@@ -225,3 +225,7 @@ The database is created automatically on first use. `orch reset` wipes it clean.
 ## License
 
 MIT
+
+---
+
+Built by [Jeff Hooton](https://hooton.codes/) · [GitHub](https://github.com/jeffdhooton)
